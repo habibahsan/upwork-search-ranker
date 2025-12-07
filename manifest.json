@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Upwork Search Ranker",
+  "version": "1.0",
+  "description": "Adds ranking numbers to Upwork project search results",
+  "license": "MIT",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["*://*.upwork.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
